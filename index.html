@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <!-- 1. <title>, elementen ger sidan en titel i tabben. -->
+    <title>Paulina Bonnevier</title>
+    <style>
+        table, th, td, caption {
+            border: 1px solid black;
+        }
+
+        th, td, caption {
+            padding: 10px;
+            justify-self: center;
+        }
+
+        img {
+            width: auto;
+            height: 500px;
+        }
+    </style>
+</head>
+<body>
+<!-- 2. <h1>, elementet är den största av de olika titeltexter som finns-->
+<h1>Paulina Bonnevier</h1>
+<!-- 2. <h2>, elementet är den näst största av de olika titeltexter som finns-->
+<h2>Introduktion</h2>
+<!-- 3. <p>, elementet används främst för brödtext.-->
+<!-- 6. <strong>, elementet används för att göra en text fetstilt.-->
+<p>Hej! Jag heter Paulina Bonnevier och är 30 år gammal. Jag är från börjar från <b>Gävle</b>, då tänker många
+    <!-- 7. <em>, elementet används till att göra en text kursiv.-->
+    direkt på <i>gävlebocken</i></p>
+<!-- 5. <img>, elementet används för att visa bilder, och bör ha en alternativ text utifall bilden inte skulle fungera eller för tillgänglighet.-->
+<img src="images/gavlebocken.jpg" alt="Gävlebocken i dagsljus"/>
+<p>Just nu bor jag dock i <b>Karlskrona</b>, som är en örlogsstad känt för att en del av staden är på <b>UNESCO:s</b>
+    världsarvslista. Men även för idyllen med de små röda husen på en av öarna i staden, <b>Brändaholm</b>,
+    som kan ses på bilden härunder.</p>
+<img src="images/braendaholmR.jpg" alt="En fin bild på Brändaholm"/>
+<p>Hit flyttade jag för att plugga <i>spelutveckling</i> för ett antal år sedan, efter examen blev jag kvar här och
+    jobbar som mjukvaruutvecklare. Då kan man fundera på varför jag ens går den här kursen? Framförallt så är det för
+    att jag känner att jag har missat grunderna då jag gick direkt från spelutveckling till mjukvaruutveckling och
+    tänker att kursen kan ge mig det jag missat.</p>
+
+<h2>Husdjur</h2>
+<!-- 4. <a>, elementet används för länkar-->
+<p>Jag har tillsammans med min sambo två katter som vi adopterade från <a href="https://kks.nu/">Kattkommando syd</a>.
+    De är 3.5 år gamla bröder och ingen särskild ras, bara vanliga huskatter. De heter Guffe och Nisse, Nisse hette dock
+    Paddel när vi adopterade honom, men vi tyckte inte det passade så han fick byta namn.</p>
+<!-- 2. <h3>, elementet är den tredje största titeltexten-->
+<h3>Guffe</h3>
+<hr/>
+<img src="images/Guffe1.jpg" alt="Katten Guffe med stora ögon"/>
+<img src="images/Guffe3.jpg" alt="Katten Guffe utomhus på hösten"/>
+<img src="images/Guffe4.jpg" alt="Katten Guffe som ligger på ett tangentbord"/>
+<img src="images/Guffe5.jpg" alt="Katten Guffe sitter i en låda"/>
+
+<h3>Nisse</h3>
+<hr/>
+<img src="images/Nisse1.jpg" alt="Katten Nisse sitter i ett fönster"/>
+<img src="images/Nisse2.jpg" alt="Katten Nisse ligger ovanpå en pc"/>
+<img src="images/Nisse3.jpg" alt="Katten Nisse sover"/>
+<img src="images/Nisse4.jpg" alt="Närbild på katten Nisse"/>
+
+<h2>Intressen</h2>
+<p>Främst så gillar jag att spela och spelar just nu</p>
+<!-- 9. <ul>, elementet används för att göra en lista där varje sak i listan behöver en egen <li> tagg-->
+<ul>
+    <li>Overwatch</li>
+    <li>Hollow knight: Silksong</li>
+    <li>Split fiction</li>
+    <li>Raft</li>
+</ul>
+<p>Jag har även några <i>Granny hobbies</i> som jag brukar kalla dem, så jag virkar och broderar men har även några
+    stickningsprojekt klara.</p>
+
+<!-- 8. <table><tr><td>, används för att göra en tabell, där <table> gör att det blir en tabell medan <tr> och <td> är för tabellens innehåll -->
+<table>
+    <caption><b>Vart jag var, vart jag är, och vart jag är på väg</b></caption>
+    <thead>
+    <tr>
+        <th scope="col">Kategori</th>
+        <th scope="col">Då</th>
+        <th scope="col">Nu</th>
+        <th scope="col">Sen</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <th scope="row">Träning</th>
+        <td>Aldrig satt en fot i ett gym</td>
+        <td>Gå till gymmet regelbundet</td>
+        <td>Vara i den bästa formen i mitt liv</td>
+    </tr>
+    <tr>
+        <th scope="row">"Crafting"</th>
+        <td>Små lätta stickade projekt</td>
+        <td>Större projekt i virkning, stickning, och broderi</td>
+        <td>Göra egna mönster</td>
+    </tr>
+    <tr>
+        <th scope="row">Husdjur</th>
+        <td>Inga djur</td>
+        <td>2 katter</td>
+        <td>2 katter och 2 berner sennenhundar</td>
+    </tr>
+    <tr>
+        <th scope="row">Karriär</th>
+        <td>Diverse sommarjobb</td>
+        <td>Mjukvaruutvecklare</td>
+        <td>Senior mjukvaruutvecklare</td>
+    </tr>
+    </tbody>
+</table>
+</body>
+</html>
